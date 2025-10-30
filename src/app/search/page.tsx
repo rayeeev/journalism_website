@@ -84,21 +84,21 @@ export default function SearchPage() {
                 variant="outline"
                 size="sm"
                 onClick={() => {
-                  setSearchQuery("Student Life");
-                  router.push("/stories?category=student_life");
+                  setSearchQuery("Student Stories");
+                  router.push("/stories?category=student_stories");
                 }}
               >
-                Student Life
+                Student Stories
               </Button>
               <Button
                 variant="outline"
                 size="sm"
                 onClick={() => {
-                  setSearchQuery("Opinion");
-                  router.push("/stories?category=opinion");
+                  setSearchQuery("Short Stories");
+                  router.push("/stories?category=short_stories");
                 }}
               >
-                Opinion
+                Short Stories
               </Button>
             </div>
           </div>

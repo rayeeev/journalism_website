@@ -33,7 +33,7 @@ export function Header() {
             <Link href="/" className="flex items-center gap-2">
               <img src="/logo.jpg" alt="Laney College Journalism Club logo" className="h-10 w-10 rounded-lg border-2 border-primary" />
               <div className="hidden flex-col md:flex">
-                <span className="text-lg font-bold leading-none">Laney College</span>
+                <span className="text-lg font-bold leading-none">Laney Student Publishing House</span>
                 <span className="text-xs text-muted-foreground">Journalism Club</span>
               </div>
             </Link>

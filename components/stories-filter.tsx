@@ -18,8 +18,8 @@ import { Calendar, ChevronDown } from "lucide-react";
 // Mapping between Sanity values and display names
 const CATEGORY_MAP: Record<string, string> = {
   'campus_news': 'Campus News',
-  'student_life': 'Student Life',
-  'opinion': 'Opinion',
+  'student_stories': 'Student Stories',
+  'short_stories': 'Short Stories',
   'sports': 'Sports',
   'arts_culture': 'Arts & Culture'
 };
@@ -27,8 +27,8 @@ const CATEGORY_MAP: Record<string, string> = {
 const categories = [
   { value: 'all', label: 'All' },
   { value: 'campus_news', label: 'Campus News' },
-  { value: 'student_life', label: 'Student Life' },
-  { value: 'opinion', label: 'Opinion' },
+  { value: 'student_stories', label: 'Student Stories' },
+  { value: 'short_stories', label: 'Short Stories' },
   { value: 'sports', label: 'Sports' },
   { value: 'arts_culture', label: 'Arts & Culture' }
 ];

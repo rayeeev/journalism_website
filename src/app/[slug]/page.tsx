@@ -14,8 +14,8 @@ import { ShareButton } from "@/components/ui/ShareButton";
 // Mapping between Sanity values and display names
 const CATEGORY_MAP: Record<string, string> = {
   'campus_news': 'Campus News',
-  'student_life': 'Student Life',
-  'opinion': 'Opinion',
+  'student_stories': 'Student Stories',
+  'short_stories': 'Short Stories',
   'sports': 'Sports',
   'arts_culture': 'Arts & Culture'
 };

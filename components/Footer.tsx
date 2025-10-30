@@ -50,13 +50,13 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/stories?category=student_life" className="text-muted-foreground hover:text-foreground">
-                  Student Life
+                <Link href="/stories?category=student_stories" className="text-muted-foreground hover:text-foreground">
+                  Student Stories
                 </Link>
               </li>
               <li>
-                <Link href="/stories?category=opinion" className="text-muted-foreground hover:text-foreground">
-                  Opinion
+                <Link href="/stories?category=short_stories" className="text-muted-foreground hover:text-foreground">
+                  Short Stories
                 </Link>
               </li>
               <li>
@@ -76,25 +76,13 @@ export function Footer() {
             <h3 className="mb-4 text-sm font-semibold">Connect With Us</h3>
             <div className="flex gap-3">
               <a
-                href="#"
-                className="flex h-9 w-9 items-center justify-center rounded-lg border bg-background transition-colors hover:bg-accent"
-              >
-                <Facebook className="h-4 w-4" />
-              </a>
-              <a
-                href="#"
-                className="flex h-9 w-9 items-center justify-center rounded-lg border bg-background transition-colors hover:bg-accent"
-              >
-                <Twitter className="h-4 w-4" />
-              </a>
-              <a
-                href="#"
+                href="https://www.instagram.com/laneypublishinghouse/"
                 className="flex h-9 w-9 items-center justify-center rounded-lg border bg-background transition-colors hover:bg-accent"
               >
                 <Instagram className="h-4 w-4" />
               </a>
               <a
-                href="#"
+                href="mailto:casalaneyedu@gmail.com"
                 className="flex h-9 w-9 items-center justify-center rounded-lg border bg-background transition-colors hover:bg-accent"
               >
                 <Mail className="h-4 w-4" />

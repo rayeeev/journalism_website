@@ -198,19 +198,21 @@ export default async function IndexPage() {
       <section id="about" className="border-t bg-background">
         <div className="container mx-auto px-4 py-16">
           <div className="mx-auto max-w-3xl text-center">
-            <h2 className="mb-4 text-3xl font-bold">About the Journalism Club</h2>
+            <h2 className="mb-4 text-3xl font-bold">About the Laney Student Publishing House</h2>
             <Separator className="mx-auto mb-6 w-24" />
             <p className="mb-6 text-lg text-muted-foreground">
-              We are a dedicated group of student journalists at Laney College committed to telling the stories
-              that matter to our community. Through investigative reporting, feature writing, and multimedia
-              storytelling, we strive to inform, engage, and inspire action.
+              We are dedicated Laney students committed to making a positive change
+              in our community by promoting reading and fostering cultural awareness
+              across diverse cultures and ethnicities of the World. Through investigative
+              reporting, feature writing, and multimedia storytelling, we strive to inform,
+              engage, and inspire action.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">
               <Button size="lg" variant="outline" asChild>
-                <Link href="#contact">Get In Touch</Link>
+                <Link href="mailto:casalaneyedu@gmail.com">Get In Touch</Link>
               </Button>
               <Button size="lg" asChild>
-                <Link href="#contact">Become Publisher</Link>
+                <Link href="https://forms.gle/vBMb3xSc8HcrnJe98">Become Publisher</Link>
               </Button>
             </div>
           </div>
