@@ -165,11 +165,11 @@ export default async function IndexPage() {
                   <Card className="transition-shadow hover:shadow-md">
                     <div className="grid gap-4 p-6 md:grid-cols-[200px_1fr]">
                       {post.image && (
-                        <div className="aspect-video overflow-hidden rounded-lg md:aspect-square">
+                        <div className="aspect-video overflow-hidden md:aspect-auto">
                           <img
-                            src={urlFor(post.image)?.width(200).height(200).url() || ""}
+                            src={urlFor(post.image)?.width(800).height(600).url() || ""}
                             alt={post.title}
-                            className="h-full w-full object-cover"
+                            className="h-full w-full object-cover transition-transform hover:scale-105"
                           />
                         </div>
                       )}
