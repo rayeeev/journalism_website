@@ -167,7 +167,7 @@ export default async function IndexPage() {
                       {post.image && (
                         <div className="aspect-video overflow-hidden md:aspect-auto">
                           <img
-                            src={urlFor(post.image)?.width(600).height(400).url() || ""}
+                            src={urlFor(post.image)?.width(400).height(300).url() || ""}
                             alt={post.title}
                             className="h-full w-full object-cover transition-transform hover:scale-105"
                           />
