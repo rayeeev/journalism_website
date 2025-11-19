@@ -162,7 +162,7 @@ export default async function IndexPage() {
             <div className="grid gap-4">
               {morePosts.map((post) => (
                 <Link key={post._id} href={`/${post.slug.current}`}>
-                  <Card className="transition-shadow hover:shadow-md">
+                  <Card className="overflow-hidden transition-shadow hover:shadow-md">
                     <div className="grid md:grid-cols-2">
                       {post.image && (
                         <div className="aspect-video overflow-hidden md:aspect-auto">
