@@ -165,18 +165,18 @@ export default async function IndexPage() {
                   <Card className="transition-shadow hover:shadow-md">
                     <div className="grid md:grid-cols-2">
                       {post.image && (
-                        <div className="aspect-video overflow-hidden md:aspect-auto m-0">
+                        <div className="aspect-video overflow-hidden md:aspect-auto">
                           <img
-                            src={urlFor(post.image)?.width(800).height(600).url() || ""}
+                            src={urlFor(post.image)?.width(600).height(400).url() || ""}
                             alt={post.title}
                             className="h-full w-full object-cover transition-transform hover:scale-105"
                           />
                         </div>
                       )}
-                      <div className="flex flex-col justify-center">
-                        <CardTitle className="mb-2">{post.title}</CardTitle>
+                      <div className="flex flex-col justify-center px-6 py-4">
+                        <CardTitle className="mb-1 text-xl">{post.title}</CardTitle>
                         {post.excerpt && (
-                          <CardDescription className="mb-3 line-clamp-2">
+                          <CardDescription className="mb-2 line-clamp-2">
                             {post.excerpt}
                           </CardDescription>
                         )}
